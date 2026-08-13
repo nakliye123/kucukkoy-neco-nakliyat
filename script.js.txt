@@ -1,0 +1,60 @@
+// Form gönderimi + WhatsApp yönlendirme
+document.addEventListener('DOMContentLoaded', function () {
+    const form = document.getElementById('quoteForm');
+    const messageEl = document.getElementById('formMessage');
+
+    if (form) {
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // Form verilerini al
+            const formData = new FormData(form);
+            const ad = formData.get('ad')?.trim() || '';
+            const telefon = formData.get('telefon')?.trim() || '';
+            const nereden = formData.get('nereden')?.trim() || '';
+            const nereye = formData.get('nereye')?.trim() || '';
+            const mesaj = formData.get('mesaj')?.trim() || '';
+
+            // Basit doðrulama
+            if (!ad || !telefon || !nereden || !nereye) {
+                messageEl.textContent = 'Lütfen zorunlu alanlarý doldurun.';
+                messageEl.style.color = '#dc2626';
+                return;
+            }
+
+            // WhatsApp mesajý oluþtur
+            const whatsappMessage = 
+`Merhaba, Küçükköy Evden Eve Nakliyat için teklif almak istiyorum.
+
+?? Ad Soyad: ${ad}
+?? Telefon: ${telefon}
+?? Nereden: ${nereden}
+?? Nereye: ${nereye}
+?? Not: ${mesaj || 'Yok'}`;
+
+            // WhatsApp linki (0538 634 98 16)
+            const whatsappUrl = `https://wa.me/905386349816?text=${encodeURIComponent(whatsappMessage)}`;
+
+            // Kullanýcýya bilgi ver
+            messageEl.textContent = 'Yönlendiriliyorsunuz... WhatsApp açýlacak.';
+            messageEl.style.color = '#16a34a';
+
+            // Kýsa gecikme sonrasý WhatsApp'ý aç
+            setTimeout(() => {
+                window.open(whatsappUrl, '_blank');
+                
+                // Formu temizle
+                form.reset();
+                messageEl.textContent = 'Teþekkürler! WhatsApp üzerinden size dönüþ yapacaðýz.';
+            }, 600);
+        });
+    }
+
+    // Tüm WhatsApp butonlarýna týklanýnca varsayýlan mesaj ekle (opsiyonel)
+    document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+        // Eðer zaten özel mesaj yoksa genel mesaj ekle
+        if (!link.href.includes('text=')) {
+            link.href = 'https://wa.me/905386349816?text=' + encodeURIComponent('Merhaba, Küçükköy evden eve nakliyat için teklif almak istiyorum.');
+        }
+    });
+});

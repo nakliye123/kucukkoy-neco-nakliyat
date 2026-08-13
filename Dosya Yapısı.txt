@@ -1,0 +1,7 @@
+kucukkoy-neco-nakliyat/
++¦¦ index.html
++¦¦ style.css
++¦¦ script.js
++¦¦ robots.txt
++¦¦ sitemap.xml
+L¦¦ README.md

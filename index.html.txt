@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Küçükköy Evden Eve Nakliyat | Neco Nakliyat - 1993'ten Beri Güven</title>
+    <meta name="description" content="Küçükköy evden eve nakliyat hizmeti. Neco Nakliyat ile K1-K3 belgeli, sigortalý, asansörlü ve uygun fiyatlý taþýmacýlýk. Gaziosmanpaþa ve tüm Ýstanbul. Ücretsiz keþif.">
+    <meta name="keywords" content="küçükköy evden eve nakliyat, gaziosmanpaþa nakliyat, neco nakliyat, istanbul evden eve, asansörlü nakliyat küçükköy">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://neconakliyat.com/kucukkoy-evden-eve-nakliyat">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Küçükköy Evden Eve Nakliyat | Neco Nakliyat">
+    <meta property="og:description" content="1993'ten beri K1-K3 belgeli, sigortalý evden eve nakliyat. Küçükköy ve Gaziosmanpaþa'da profesyonel hizmet.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://neconakliyat.com/">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MovingCompany",
+      "name": "Neco Nakliyat - Küçükköy Evden Eve Nakliyat",
+      "url": "https://neconakliyat.com",
+      "telephone": ["+902124309194", "+905386349816", "+905354143452"],
+      "email": "info@neconakliyat.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Güvercintepe Mah. Þen Sokak No:8 D:7",
+        "addressLocality": "Baþakþehir",
+        "addressRegion": "Ýstanbul",
+        "addressCountry": "TR"
+      },
+      "areaServed": ["Küçükköy", "Gaziosmanpaþa", "Ýstanbul"],
+      "foundingDate": "1993",
+      "priceRange": "$$"
+    }
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">??</span>
+                <div>
+                    <strong>Neco Nakliyat</strong>
+                    <small>Küçükköy Evden Eve</small>
+                </div>
+            </div>
+            <nav class="nav">
+                <a href="#hizmetler">Hizmetler</a>
+                <a href="#nedenbiz">Neden Biz?</a>
+                <a href="#surec">Süreç</a>
+                <a href="#teklif">Teklif Al</a>
+                <a href="#iletisim">Ýletiþim</a>
+            </nav>
+            <div class="header-phones">
+                <a href="tel:+902124309194" class="phone-btn">0212 430 91 94</a>
+                <a href="https://wa.me/905386349816" class="whatsapp-btn" target="_blank">WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="badge">1993'ten Beri • K1-K3 Belgeli</span>
+                <h1>Küçükköy Evden Eve Nakliyat</h1>
+                <p class="hero-desc">Neco Nakliyat güvencesiyle sigortalý, asansörlü ve hasarsýz taþýmacýlýk. Küçükköy, Gaziosmanpaþa ve tüm Ýstanbul’da 30+ yýllýk tecrübe.</p>
+                <div class="hero-stats">
+                    <div><strong>30+</strong><span>Yýl Tecrübe</span></div>
+                    <div><strong>15.000+</strong><span>Mutlu Müþteri</span></div>
+                    <div><strong>7/24</strong><span>Hizmet</span></div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#teklif" class="btn btn-primary">Ücretsiz Teklif Al</a>
+                    <a href="tel:+905386349816" class="btn btn-outline">Hemen Ara</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1600518464441-9154a4dea21b?w=700&q=80" alt="Küçükköy Evden Eve Nakliyat - Neco Nakliyat" loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <!-- Hizmetler -->
+    <section id="hizmetler" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2>Küçükköy’de Sunduðumuz Hizmetler</h2>
+                <p>Evden eve nakliyattan asansörlü taþýmaya kadar tüm ihtiyaçlarýnýz için tek adres</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500&q=80" alt="Evden Eve Nakliyat">
+                    <div class="card-body">
+                        <h3>Evden Eve Nakliyat</h3>
+                        <p>Paketleme, söküm, taþýma ve montaj dahil eksiksiz hizmet. Eþyalarýnýz sigorta güvencesinde.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=500&q=80" alt="Asansörlü Nakliyat">
+                    <div class="card-body">
+                        <h3>Asansörlü Taþýmacýlýk</h3>
+                        <p>Yüksek katlarda merdiven derdi olmadan hýzlý ve hasarsýz taþýma. Küçükköy’de sýk tercih edilir.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=500&q=80" alt="Ofis Taþýma">
+                    <div class="card-body">
+                        <h3>Ofis & Ýþyeri Taþýma</h3>
+                        <p>Ýþ akýþýnýzý bozmadan planlý, hýzlý ve profesyonel ofis taþýma hizmeti.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1607083206869-4c7976b73639?w=500&q=80" alt="Paketleme">
+                    <div class="card-body">
+                        <h3>Profesyonel Paketleme</h3>
+                        <p>Kýrýlacak eþyalar, beyaz eþya ve mobilyalar özel malzemelerle özenle paketlenir.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=500&q=80" alt="Þehirler Arasý">
+                    <div class="card-body">
+                        <h3>Þehirler Arasý Nakliyat</h3>
+                        <p>Türkiye’nin her noktasýna sigortalý ve takip edilebilir þehirler arasý taþýmacýlýk.</p>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1586528116493-a029325540fa?w=500&q=80" alt="Depolama">
+                    <div class="card-body">
+                        <h3>Eþya Depolama</h3>
+                        <p>Kýsa ve uzun süreli güvenli, iklim kontrollü depolama çözümleri.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neden Biz -->
+    <section id="nedenbiz" class="why-us">
+        <div class="container">
+            <div class="section-header">
+                <h2>Neden Neco Nakliyat?</h2>
+                <p>30 yýlý aþkýn tecrübe ve binlerce mutlu müþteri</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">???</div>
+                    <h3>K1-K3 Belgeli & Sigortalý</h3>
+                    <p>Ulaþtýrma Bakanlýðý onaylý yetki belgesi ve tüm eþyalar için sigorta güvencesi.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">??</div>
+                    <h3>Zamanýnda Teslimat</h3>
+                    <p>Söz verdiðimiz gün ve saatte yükleme, planlý lojistikle gecikmesiz taþýma.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">??</div>
+                    <h3>Þeffaf Net Fiyat</h3>
+                    <p>Ücretsiz keþif sonrasý sürpriz ek ücret yok. Baþtan net fiyat garantisi.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">??</div>
+                    <h3>7/24 Destek</h3>
+                    <p>Taþýnma öncesi ve sonrasý her sorunuzda ekibimiz her zaman ulaþýlabilir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Süreç -->
+    <section id="surec" class="process">
+        <div class="container">
+            <div class="section-header">
+                <h2>4 Adýmda Sorunsuz Taþýnma</h2>
+            </div>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <h3>Ücretsiz Keþif</h3>
+                    <p>Eþyalarýnýzý yerinde veya görüntülü inceliyoruz, net fiyat teklifi sunuyoruz.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <h3>Planlama</h3>
+                    <p>Size uygun gün ve saati belirliyor, araç + ekip + asansör planlamasý yapýyoruz.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <h3>Paketleme & Söküm</h3>
+                    <p>Profesyonel malzemelerle paketliyor, mobilyalarý özenle söküyoruz.</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">4</div>
+                    <h3>Taþýma & Montaj</h3>
+                    <p>Sigortalý taþýma sonrasý yeni adresinizde montaj ve yerleþtirmeyi tamamlýyoruz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri -->
+    <section class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Çalýþmalarýmýzdan Kareler</h2>
+            </div>
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1600518464441-9154a4dea21b?w=600&q=80" alt="Nakliyat ekibi">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="Ev taþýma">
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&q=80" alt="Asansörlü taþýma">
+                <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?w=600&q=80" alt="Ofis taþýma">
+                <img src="https://images.unsplash.com/photo-1607083206869-4c7976b73639?w=600&q=80" alt="Paketleme">
+                <img src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=600&q=80" alt="Kamyon">
+            </div>
+        </div>
+    </section>
+
+    <!-- Teklif Formu -->
+    <section id="teklif" class="quote">
+        <div class="container">
+            <div class="quote-box">
+                <div class="quote-info">
+                    <h2>Ücretsiz Teklif Alýn</h2>
+                    <p>Formu doldurun, ayný gün size dönüþ yapalým. Küçükköy ve tüm Ýstanbul için geçerli.</p>
+                    <ul>
+                        <li>? Ücretsiz keþif</li>
+                        <li>? Net ve þeffaf fiyat</li>
+                        <li>? Ayný gün dönüþ</li>
+                        <li>? Sigortalý taþýma</li>
+                    </ul>
+                    <div class="quote-phones">
+                        <a href="tel:+902124309194">0212 430 91 94</a>
+                        <a href="tel:+905386349816">0538 634 98 16</a>
+                        <a href="tel:+905354143452">0535 414 34 52</a>
+                    </div>
+                </div>
+                <form id="quoteForm" class="quote-form">
+                    <input type="text" name="ad" placeholder="Adýnýz Soyadýnýz" required>
+                    <input type="tel" name="telefon" placeholder="Telefon Numaranýz" required>
+                    <input type="text" name="nereden" placeholder="Nereden (Küçükköy / Mahalle)" required>
+                    <input type="text" name="nereye" placeholder="Nereye" required>
+                    <textarea name="mesaj" rows="3" placeholder="Eþya durumu, kat, asansör ihtiyacý vb."></textarea>
+                    <button type="submit" class="btn btn-primary">Teklif Ýste</button>
+                    <p id="formMessage" class="form-message"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ýletiþim -->
+    <section id="iletisim" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ýletiþim</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <strong>?? Adres</strong>
+                        <p>Güvercintepe Mah. Þen Sokak No:8 D:7<br>Baþakþehir / Ýstanbul</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>?? Telefon</strong>
+                        <p>
+                            <a href="tel:+902124309194">0212 430 91 94</a><br>
+                            <a href="tel:+905386349816">0538 634 98 16</a><br>
+                            <a href="tel:+905354143452">0535 414 34 52</a>
+                        </p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>?? E-posta</strong>
+                        <p><a href="mailto:info@neconakliyat.com">info@neconakliyat.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <strong>?? Çalýþma Saatleri</strong>
+                        <p>7 gün 24 saat — 7/24 Nakliyat Hizmeti</p>
+                    </div>
+                    <a href="https://wa.me/905386349816?text=Merhaba,%20Küçükköy%20evden%20eve%20nakliyat%20için%20teklif%20almak%20istiyorum." class="btn btn-whatsapp" target="_blank">
+                        WhatsApp ile Yazýn
+                    </a>
+                </div>
+                <div class="map">
+                    <iframe 
+                        src="https://maps.google.com/maps?q=Güvercintepe+Mah.+Þen+Sokak+No:8+Baþakþehir+Ýstanbul&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" height="100%" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <strong>Neco Nakliyat</strong>
+                    <p>1993’ten beri Ýstanbul’da evden eve nakliyat, ofis taþýma ve asansörlü taþýmacýlýk. K1-K3 Yetki Belgesi ile sigortalý ve güvenli taþýmacýlýk.</p>
+                </div>
+                <div>
+                    <strong>Hýzlý Linkler</strong>
+                    <a href="#hizmetler">Hizmetler</a>
+                    <a href="#teklif">Teklif Al</a>
+                    <a href="#iletisim">Ýletiþim</a>
+                </div>
+                <div>
+                    <strong>Ýletiþim</strong>
+                    <p>0212 430 91 94</p>
+                    <p>info@neconakliyat.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Neco Nakliyat. Tüm haklarý saklýdýr. | Küçükköy Evden Eve Nakliyat</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
